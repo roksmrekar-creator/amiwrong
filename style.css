@@ -1,0 +1,190 @@
+/* ─── Reset & Base ─── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --border: #e4e2da;
+  --text: #1a1a18;
+  --muted: #6b6b63;
+  --accent: #1a3a2a;
+  --accent-light: #e8f0eb;
+  --tag-bg: #dff0e4;
+  --tag-text: #1a5c35;
+  --font: 'Georgia', 'Times New Roman', serif;
+  --sans: system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 18px;
+  line-height: 1.7;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ─── Header ─── */
+header {
+  background: var(--accent);
+  padding: 36px 0 30px;
+  margin-bottom: 56px;
+}
+
+.logo {
+  font-family: var(--sans);
+  font-size: 26px;
+  font-weight: 800;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.logo:hover { opacity: 0.85; }
+
+.tagline {
+  font-family: var(--sans);
+  font-size: 14px;
+  color: rgba(255,255,255,0.65);
+  letter-spacing: 0.2px;
+}
+
+/* ─── Post cards ─── */
+main { flex: 1; }
+
+.posts { display: flex; flex-direction: column; gap: 32px; padding-bottom: 72px; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 32px 36px;
+  transition: box-shadow 0.15s;
+}
+
+.card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.07); }
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.tag {
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+time {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.card h2 { font-size: 22px; line-height: 1.35; margin-bottom: 10px; }
+
+.card h2 a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+.card h2 a:hover { color: var(--accent); }
+
+.excerpt {
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 18px;
+  line-height: 1.6;
+}
+
+.read-more {
+  font-family: var(--sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  text-decoration: none;
+  letter-spacing: 0.2px;
+}
+
+.read-more:hover { text-decoration: underline; }
+
+/* ─── Single post page ─── */
+.post-page { padding-bottom: 72px; }
+
+.back-link {
+  display: inline-block;
+  font-family: var(--sans);
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: none;
+  margin-bottom: 36px;
+}
+
+.back-link:hover { color: var(--accent); }
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+#post-content h1 {
+  font-size: 34px;
+  line-height: 1.25;
+  margin-bottom: 36px;
+  font-weight: 700;
+}
+
+.post-body { max-width: 680px; }
+
+.post-body p { margin-bottom: 22px; color: #2a2a28; }
+
+.post-body h2 {
+  font-size: 22px;
+  margin: 36px 0 14px;
+  color: var(--accent);
+}
+
+.post-body strong { font-weight: 700; }
+.post-body em { font-style: italic; }
+
+/* ─── Footer ─── */
+footer {
+  background: var(--accent);
+  padding: 24px 0;
+  margin-top: auto;
+}
+
+footer p {
+  font-family: var(--sans);
+  font-size: 13px;
+  color: rgba(255,255,255,0.5);
+  text-align: center;
+}
+
+/* ─── Responsive ─── */
+@media (max-width: 600px) {
+  header { padding: 28px 0 22px; margin-bottom: 36px; }
+  .logo { font-size: 22px; }
+  .card { padding: 24px 20px; }
+  #post-content h1 { font-size: 26px; }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Am I Wrong? — Ekonomski blog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">Am I Wrong?</a>
+      <p class="tagline">Ekonomske analize, ki postavljajo prava vprašanja.</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="posts" id="posts-list">
+      <!-- Posts injected by JS -->
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 amiwrong.com — Vse pravice pridržane.</p>
+    </div>
+  </footer>
+
+  <script src="posts.js"></script>
+  <script>
+    const list = document.getElementById('posts-list');
+    posts
+      .slice()
+      .sort((a, b) => new Date(b.date) - new Date(a.date))
+      .forEach(post => {
+        const card = document.createElement('article');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="card-meta">
+            <span class="tag">${post.tag}</span>
+            <time>${formatDate(post.date)}</time>
+          </div>
+          <h2><a href="${post.pdf}" target="_blank">${post.title}</a></h2>
+          <p class="excerpt">${post.excerpt}</p>
+          <a class="read-more" href="${post.pdf}" target="_blank">Preberi več &rarr;</a>
+        `;
+        list.appendChild(card);
+      });
+
+    function formatDate(iso) {
+      return new Date(iso).toLocaleDateString('sl-SI', { year: 'numeric', month: 'long', day: 'numeric' });
+    }
+  </script>
+</body>
+</html>

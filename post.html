@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Am I Wrong?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <a href="index.html" class="logo">Am I Wrong?</a>
+      <p class="tagline">Ekonomske analize, ki postavljajo prava vprašanja.</p>
+    </div>
+  </header>
+
+  <main class="container post-page">
+    <a href="index.html" class="back-link">&larr; Nazaj na vse članke</a>
+    <article id="post-content">
+      <!-- Injected by JS -->
+    </article>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 amiwrong.com — Vse pravice pridržane.</p>
+    </div>
+  </footer>
+
+  <script src="posts.js"></script>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const id = parseInt(params.get('id'));
+    const post = posts.find(p => p.id === id);
+
+    if (!post) {
+      document.getElementById('post-content').innerHTML = '<p>Članek ni bil najden.</p>';
+    } else {
+      document.title = post.title + ' — Am I Wrong?';
+      document.getElementById('post-content').innerHTML = `
+        <div class="post-header">
+          <span class="tag">${post.tag}</span>
+          <time>${formatDate(post.date)}</time>
+        </div>
+        <h1>${post.title}</h1>
+        <div class="post-body">${post.content}</div>
+      `;
+    }
+
+    function formatDate(iso) {
+      return new Date(iso).toLocaleDateString('sl-SI', { year: 'numeric', month: 'long', day: 'numeric' });
+    }
+  </script>
+</body>
+</html>
