@@ -1,0 +1,42 @@
+[
+  {
+    "id": "evt-001",
+    "subject": "Relocation - Smith Family",
+    "start": { "dateTime": "2026-08-21T08:00:00.0000000", "timeZone": "UTC" },
+    "end": { "dateTime": "2026-08-21T13:00:00.0000000", "timeZone": "UTC" },
+    "body": {
+      "contentType": "text",
+      "content": "Relocation Type: Residential\nVolume: 18 m3\nPacking Difficulty: 2\nCustomer: John Smith\nCustomer Phone: +1 555 0142\nCustomer Address: 12 Example St, Springfield\nNotes: Second-floor walk-up, no elevator."
+    }
+  },
+  {
+    "id": "evt-002",
+    "subject": "Relocation - Acme Corp HQ move",
+    "start": { "dateTime": "2026-08-21T09:00:00.0000000", "timeZone": "UTC" },
+    "end": { "dateTime": "2026-08-21T17:00:00.0000000", "timeZone": "UTC" },
+    "body": {
+      "contentType": "html",
+      "content": "<p>Relocation Type: Office</p><p>Volume: 62 m3</p><p>Packing Difficulty: 4</p><p>Customer: Acme Corp</p><p>Customer Phone: +1 555 0199</p><p>Customer Address: 400 Business Park Dr</p><p>Notes: Server room equipment, handle with care. Loading dock available.</p>"
+    }
+  },
+  {
+    "id": "evt-003",
+    "subject": "Relocation - Kral piano transport",
+    "start": { "dateTime": "2026-08-22T10:00:00.0000000", "timeZone": "UTC" },
+    "end": { "dateTime": "2026-08-22T14:00:00.0000000", "timeZone": "UTC" },
+    "body": {
+      "contentType": "text",
+      "content": "Relocation Type: Specialty\nVolume: 8 m3\nPacking Difficulty: 5\nCustomer: Eva Kralova\nCustomer Email: eva.kralova@example.com\nCustomer Address: 7 Hillside Rd\nNotes: Antique grand piano, requires extreme care and specialty straps."
+    }
+  },
+  {
+    "id": "evt-004",
+    "subject": "Not a relocation - team lunch",
+    "start": { "dateTime": "2026-08-21T12:00:00.0000000", "timeZone": "UTC" },
+    "end": { "dateTime": "2026-08-21T13:00:00.0000000", "timeZone": "UTC" },
+    "body": {
+      "contentType": "text",
+      "content": "Just a lunch, no relocation fields here."
+    }
+  }
+]

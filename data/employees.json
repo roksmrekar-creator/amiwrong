@@ -1,0 +1,89 @@
+[
+  {
+    "id": "e1",
+    "name": "Marta Novak",
+    "employment_type": "in_house",
+    "role": "regular",
+    "years_experience": 9,
+    "packaging_skill": 5,
+    "physical_strength": 4,
+    "logistics_experience": 5,
+    "driving_skill": 5,
+    "leadership_skill": 5
+  },
+  {
+    "id": "e2",
+    "name": "Tomas Dvorak",
+    "employment_type": "in_house",
+    "role": "regular",
+    "years_experience": 6,
+    "packaging_skill": 4,
+    "physical_strength": 5,
+    "logistics_experience": 4,
+    "driving_skill": 4,
+    "leadership_skill": 3
+  },
+  {
+    "id": "e3",
+    "name": "Petra Svobodova",
+    "employment_type": "outsourced",
+    "role": "regular",
+    "years_experience": 4,
+    "packaging_skill": 4,
+    "physical_strength": 3,
+    "logistics_experience": 3,
+    "driving_skill": 3,
+    "leadership_skill": null
+  },
+  {
+    "id": "e4",
+    "name": "Jakub Kral",
+    "employment_type": "in_house",
+    "role": "regular",
+    "years_experience": 2,
+    "packaging_skill": 3,
+    "physical_strength": 4,
+    "logistics_experience": 2,
+    "driving_skill": null,
+    "leadership_skill": null
+  },
+  {
+    "id": "e5",
+    "name": "Simona Horakova",
+    "employment_type": "outsourced",
+    "role": "regular",
+    "years_experience": 3,
+    "packaging_skill": 2,
+    "physical_strength": 2,
+    "logistics_experience": 3,
+    "driving_skill": 2,
+    "leadership_skill": 2
+  },
+  {
+    "id": "s1",
+    "name": "Adam Prochazka",
+    "employment_type": "in_house",
+    "role": "student",
+    "years_experience": 0.5,
+    "physical_strength": 5,
+    "logistics_experience": 2
+  },
+  {
+    "id": "s2",
+    "name": "Eliska Cerna",
+    "employment_type": "in_house",
+    "role": "student",
+    "years_experience": 1,
+    "physical_strength": 3,
+    "logistics_experience": 3
+  },
+  {
+    "id": "s3",
+    "name": "Filip Marek",
+    "employment_type": "outsourced",
+    "role": "student",
+    "years_experience": 0.2,
+    "physical_strength": 4,
+    "logistics_experience": 1
+  }
+]
